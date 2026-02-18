@@ -8,7 +8,7 @@ function Home() {
     <div className="home" style={{ backgroundImage: `url(${bannerImage})`}} >
        <div className='headerContainer'>
            <h1>Nedu's Luxury Apartments</h1>
-           <p>where comfort meets style...</p>
+           <p>where comfort meets luxury and home is truly home...</p>
            <Link to="/menu">
                <button>Book Now</button>
            </Link>
